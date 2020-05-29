@@ -1,6 +1,4 @@
-\#summary Manual of PoPoolation2
-
-\<wiki:toc max\_depth="2" /\>
+Manual of PoPoolation2
 
 # Requirements
 
