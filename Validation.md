@@ -1,6 +1,4 @@
-\#summary Validation of PoPoolation2
-
-\<wiki:toc max\_depth="3" /\>
+Validation of PoPoolation2
 
 # Introduction
 
