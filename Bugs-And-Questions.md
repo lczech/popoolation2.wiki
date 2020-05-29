@@ -1,4 +1,4 @@
-\#summary How to deal with Bugs and Errors
+How to deal with Bugs and Errors
 
 Please send any bug reports or any questions to:
 
