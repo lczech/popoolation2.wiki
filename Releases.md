@@ -1,6 +1,6 @@
-\#summary List of the changes in PoPoolation2
+List of the changes in PoPoolation2
 
-\== v1.201 ==
+# v1.201
 
 Mpileup2sync has been implemented in Java multi-threading; This should
 eliminate a major bottleneck in the analysis with PoPoolation2. The new
