@@ -1,7 +1,5 @@
-\#summary Using a small sample data set the main functionality of
+Using a small sample data set the main functionality of
 PoPoolation2 is demonstrated
-
-\<wiki:toc max\_depth="3" /\>
 
 # Introduction
 
